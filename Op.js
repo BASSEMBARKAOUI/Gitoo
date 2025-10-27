@@ -1,0 +1,9 @@
+// var x = 4 + 5 + parseInt("6.5");
+// var a = "20.6";
+// var b = new Number(a);// mostra 20.6
+// var c = b.toFixed(3);// mostra "20.600"
+// // var d = Math.floor(c);// mostra 20
+// let R = 2< 2.1 ? "Y" : "N";
+// document.body.innerHTML =
+// var k = new Date("2025-10-25");
+// document.body.innerHTML = k.getFullYear();
